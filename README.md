@@ -1,4 +1,5 @@
 ## 06512402 Muhammad Haikal Rohadi B
 
-lutfi gantenk (tapi boong)
-zukowi anjay mabar slebew
+10 dosa besar soeharto
+
+## furab bogor
